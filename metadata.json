@@ -1,0 +1,6 @@
+{
+  "name": "برنامه‌ریز روزانه | Daily Planner",
+  "description": "نرم‌افزار جامع و پیشرفته برنامه‌ریزی روزانه، مدیریت وظایف، جدول زمان‌بندی، ردیابی عادت‌ها و تایمر تمرکز پومودورو",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
